@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benim Aracım — Gizlilik Politikası</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #F7F2E8;
+    --surface: #FFFFFF;
+    --text: #1C1610;
+    --muted: #6B5F4F;
+    --accent: #9A7A2E;
+    --border: #E4DACA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #100B05;
+      --surface: #1B140C;
+      --text: #F4EEE3;
+      --muted: #B6A78F;
+      --accent: #C39A45;
+      --border: #2A2015;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.5rem 0 .5rem; }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 1.25rem 1.25rem .25rem;
+    margin: 1rem 0;
+  }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  strong { color: var(--accent); }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .9rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gizlilik Politikası</h1>
+  <p class="updated">Benim Aracım · Son güncelleme: 2 Ağustos 2026</p>
+
+  <p>
+    Benim Aracım bir araç takip uygulamasıdır. Kısa cevap:
+    <strong>verileriniz sizde kalır.</strong> Geliştirici olarak kayıtlarınıza
+    erişimimiz yok, hesap açmanız istenmiyor ve uygulamada analitik ya da
+    reklam izleme bulunmuyor.
+  </p>
+
+  <h2>Verileriniz nerede duruyor?</h2>
+  <div class="card">
+    <ul>
+      <li>
+        Araç, yakıt, masraf, hatırlatıcı, ceza, kaza ve lastik kayıtlarınız
+        cihazınızda saklanır. <strong>iCloud eşitlemesi varsayılan olarak
+        kapalıdır</strong> ve ilk açılışta size bir kez sorulur. Açarsanız bu
+        kayıtlar <strong>sizin kendi iCloud hesabınızın özel (private)
+        veritabanında</strong> eşitlenir; bu alana yalnızca siz erişebilirsiniz,
+        geliştirici erişemez. Eşitleme açıkken kayıtlar uygulamanın kendi
+        takvimine göre gönderilir — bir düğmeye basmanız gerekmez — ve iCloud'da
+        tek bir yedek değil, kayıt kayıt veri durur.
+      </li>
+      <li>
+        <strong>Dokümanlar ve fotoğraflar varsayılan olarak cihazınızda kalır.</strong>
+        Ruhsat, poliçe, fatura ve fiş görselleri, siz aksini seçmedikçe yalnızca
+        cihazınızın uygulama klasöründe tutulur ve hiçbir yere gönderilmez.
+        <br />
+        Ayarlar → <em>Belgeler nerede dursun?</em> ekranından bunları
+        <strong>iCloud Drive'a taşımayı seçebilirsiniz</strong>. Seçerseniz
+        belgeler <strong>sizin kendi iCloud hesabınızdaki</strong> "Benim Aracım"
+        klasörüne taşınır; diğer cihazlarınızda ve Dosyalar uygulamasında
+        görünür olurlar. Bu durumda belgeler artık yalnızca cihazınızda değil,
+        Apple'ın sunucularındaki kendi iCloud alanınızda da durur. Her iki
+        durumda da geliştirici bu dosyalara erişemez ve dosyalar üçüncü bir
+        sunucuya gönderilmez. Seçimi istediğiniz zaman geri alabilirsiniz;
+        belgeler o anda geri taşınır.
+      </li>
+      <li>
+        iCloud eşitlemeyi Ayarlar → iCloud Eşitleme'den açıp kapatabilirsiniz;
+        uygulama tüm özellikleriyle çevrimdışı çalışmaya devam eder. Aynı
+        ekrandan <strong>iCloud'daki kopyayı silebilirsiniz</strong>: cihazınızdaki
+        kayıtlara dokunulmaz.
+      </li>
+    </ul>
+  </div>
+
+  <h2>İnternete çıkan tek şey</h2>
+  <div class="card">
+    <ul>
+      <li>
+        Döviz ve gram altın kurları güncellenirken kur sağlayıcısına istek
+        gönderilir. Bu isteklerde <strong>hiçbir kişisel veriniz ya da araç
+        bilginiz yer almaz</strong>; yalnızca güncel kur listesi indirilir.
+      </li>
+      <li>
+        Kur çekilemezse uygulama son bilinen kuru kullanır ve bunu ekranda
+        belirtir. Kur verisi olmadan da kayıt tutabilirsiniz.
+      </li>
+    </ul>
+  </div>
+
+  <h2>Apple Watch</h2>
+  <p>
+    Watch uygulaması <strong>hiçbir yeni veri toplamıyor</strong> ve iCloud'a
+    bağlanmıyor. Aracınızın özeti telefonunuzdan doğrudan saatinize gidiyor —
+    cihazdan cihaza, internet üzerinden değil. Saatten girdiğiniz yakıt kaydı
+    da aynı yoldan telefona dönüyor. Saat kendi veritabanını hiç açmıyor.
+  </p>
+
+  <h2>Toplanmayan veriler</h2>
+  <div class="card">
+    <ul>
+      <li>
+        <strong>Konum takibi yok.</strong> Yakındaki istasyon ve otoparkları
+        gösteren harita için konum izni istenebilir, ama yalnızca siz
+        istediğinizde ve yalnızca uygulamayı kullanırken. Konumunuz
+        <strong>kaydedilmez, bize gönderilmez</strong> ve arka planda hiç
+        alınmaz; yalnızca haritayı ortalamak ve "en yakın" sıralamasını yapmak
+        için o an kullanılır. İzin vermezseniz harita yine çalışır — haritayı
+        kendiniz kaydırırsınız.
+      </li>
+      <li>Reklam kimliği, izleme (tracking) ya da üçüncü parti analitik yok.</li>
+      <li>Üçüncü parti SDK yok.</li>
+      <li>Hesap, e-posta ya da telefon numarası istenmiyor.</li>
+    </ul>
+  </div>
+
+  <h2>Kamera ve fotoğraflar</h2>
+  <p>
+    Kamera izni yalnızca belge taramak ve fiş fotoğrafı eklemek için istenir.
+    Çekilen görüntüler yukarıda anlatıldığı gibi varsayılan olarak cihazda kalır;
+    yalnızca siz "Belgeler nerede dursun?" ekranından iCloud Drive'ı seçerseniz
+    kendi iCloud alanınıza taşınır.
+  </p>
+  <p>
+    <strong>Fişteki yazılar cihazınızda okunur.</strong> Fiş okuma özelliği,
+    eklediğiniz fişten tutarı, litreyi, birim fiyatı, tarihi ve istasyon/satıcı
+    adını tanımak için iOS'un kendi metin tanıma altyapısını kullanır. Bu tamamen
+    cihazda yapılır: ne fotoğraf ne de çıkarılan metin herhangi bir sunucuya
+    gönderilir, üçüncü parti bir servis kullanılmaz. Uçak modunda da çalışır.
+    Masraf kategorisi tahmini de cihazda yapılır ve yalnızca
+    <strong>sizin kendi geçmiş kayıtlarınıza</strong> bakar. Öneriler
+    kendiliğinden uygulanmaz; siz onaylamadan hiçbir alan değişmez.
+  </p>
+
+  <h2>Bildirimler</h2>
+  <p>
+    Bakım, muayene, sigorta ve MTV hatırlatmaları cihazınızda planlanır
+    (local notification). Sunucu tarafı push bildirim kullanılmaz.
+  </p>
+
+  <h2>Verilerinizi dışa aktarma ve silme</h2>
+  <p>
+    Ayarlar → Veri Dışa Aktarma ile tüm kayıtlarınızı JSON ya da CSV olarak
+    indirebilir, eklediğiniz dosyaları telefonunuza geri alabilirsiniz.
+    Uygulamayı silmek cihazdaki verileri kaldırır. iCloud'daki kopyayı
+    <strong>uygulama içinden</strong> silebilirsiniz: Ayarlar → iCloud Eşitleme →
+    "iCloud'daki Kopyayı Sil". Bu işlem cihazınızdaki kayıtlara dokunmaz.
+  </p>
+
+  <h2>Çocuklar</h2>
+  <p>
+    Uygulama araç sahiplerine yöneliktir, çocuklardan bilerek veri toplamaz.
+  </p>
+
+  <h2>İletişim</h2>
+  <p>
+    Soru ve talepleriniz için:
+    <a href="mailto:sefaerenakdogan@outlook.com">sefaerenakdogan@outlook.com</a>
+  </p>
+
+  <footer>
+    Bu politika değişirse bu sayfa güncellenir ve tarih yenilenir.
+  </footer>
+</main>
+</body>
+</html>

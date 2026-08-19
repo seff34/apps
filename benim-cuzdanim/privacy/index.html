@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benim Cüzdanım — Gizlilik Politikası</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6b6b70;
+    --rule: #e5e5ea;
+    --accent: #5b46d9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0f12; --fg: #f2f2f7; --muted: #a1a1a8; --rule: #2c2c31; --accent: #9b8cff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  p { margin: 0 0 .9rem; }
+  ul { margin: 0 0 .9rem; padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0 1.5rem; }
+  footer { color: var(--muted); font-size: .875rem; }
+  .lede { font-size: 1.05rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Gizlilik Politikası</h1>
+<p class="updated">Benim Cüzdanım · Son güncelleme: 25 Temmuz 2026</p>
+
+<p class="lede">Benim Cüzdanım kişisel bütçe uygulamasıdır. Finansal verileriniz cihazınızda kalır; yalnızca siz isterseniz kendi iCloud alanınıza eşitlenir. Hesap oluşturmanız gerekmez, size ait bir kullanıcı hesabımız yoktur ve verilerinizi satmayız.</p>
+
+<h2>Verilerinizin saklanması</h2>
+<p>Girdiğiniz tüm finansal veriler — hesaplar, işlemler, bütçeler, krediler, düzenli ödemeler, yatırımlar, tasarruf hedefleri ve kategoriler — cihazınızdaki yerel bir veritabanında saklanır. Bu veriler tarafımıza iletilmez; geliştiricinin sunucularında saklanmaz. Tek istisna, aşağıda anlatılan ve tamamen sizin açtığınız iCloud eşitlemedir: bu durumda veriler Apple'ın iCloud altyapısındaki <strong>size ait özel alana</strong> gider, geliştiriciye değil.</p>
+
+<h2>Canlı piyasa verileri</h2>
+<p>Uygulama; döviz, değerli maden, kripto para ve BİST hisse kurlarını göstermek için geliştiricinin işlettiği bir kur servisine (<code>benimapi.duckdns.org</code>) HTTPS üzerinden istek yapar.</p>
+<ul>
+  <li>Bu isteklerde <strong>finansal verileriniz gönderilmez</strong>. Sadece hangi kurların istendiği bilgisi iletilir.</li>
+  <li>İstekler bir kullanıcı kimliğine bağlı değildir; reklam kimliği (IDFA/IDFV) veya cihaz kimliği gönderilmez.</li>
+  <li>Her internet isteğinde olduğu gibi, cihazınızın <strong>IP adresi</strong> sunucuya ulaşır ve sunucunun teknik günlüklerinde geçici olarak yer alabilir. Bu bilgi kimliğinizle eşleştirilmez, profilleme için kullanılmaz ve üçüncü taraflarla paylaşılmaz.</li>
+</ul>
+
+<h2>iCloud eşitleme</h2>
+<p>Uygulama içinde (Uygulama Ayarları &gt; iCloud Eşitleme) açıp kapatabileceğiniz, <strong>isteğe bağlı</strong> bir iCloud eşitleme özelliği bulunur. Varsayılan olarak <strong>kapalıdır</strong>.</p>
+<ul>
+  <li>Ayar <strong>kapalıyken iCloud'a tek bir kayıt bile gönderilmez</strong>.</li>
+  <li>Ayarı açtığınızda kayıtlarınız tek tek Apple'ın iCloud altyapısındaki <strong>size ait özel (private) iCloud alanına</strong> gönderilir. Geliştiricinin bu verilere erişimi yoktur.</li>
+  <li>Ayar açıkken gönderim <strong>arka planda, işletim sisteminin seçtiği zamanlamada kendiliğinden</strong> olur; her seferinde ayrıca onay istenmez. Bir kaydı sildiğinizde silme bilgisi de gönderilir.</li>
+  <li>Aynı kaydı iki cihazda değiştirirseniz alanlar birleştirilir; iki cihaz da aynı alanı değiştirdiyse sunucudaki değer korunur.</li>
+  <li>Cihaza özel ayarlar (tema, bildirim tercihleri, biyometrik kilit tercihi, iCloud ayarının kendisi, kur önbelleği) <strong>eşitlenmez</strong>. PIN kodunuz anahtar zincirinde (Keychain) durur ve cihazdan çıkmaz.</li>
+  <li>Ayrıca istediğiniz an tüm verinizi tek bir dosyaya yazıp dışa aktarabilir ve o dosyadan geri yükleyebilirsiniz. Bu dosya iCloud'dan bağımsızdır, iCloud hesabınız olmasa da çalışır ve nereye kaydedileceğine siz karar verirsiniz. Geri yükleme cihazdaki mevcut verilerin yerine dosyadakileri yazar, ayrıca onayınızı gerektirir ve öncesinde cihaza otomatik bir güvenlik yedeği kaydedilir.</li>
+  <li>iCloud'da saklanan veriler Apple'ın gizlilik politikasına tabidir.</li>
+</ul>
+
+<h2>Bildirimler</h2>
+<p>Bütçe, limit, hatırlatma ve abonelik bildirimleri tamamen cihazınızda yerel olarak zamanlanır. Bunların içeriği cihazınızın dışına çıkmaz.</p>
+<p>Bunlardan ayrı olarak, uygulama duyuruları için Apple'ın bildirim servisi kullanılır. Bu özellik <strong>varsayılan olarak kapalıdır</strong> ve Bildirim Ayarları'ndan açılır. Açtığınızda cihazınız Apple'ın bildirim servisine kaydolur; bu kayıt için üretilen tanımlayıcı <strong>Apple'da kalır, geliştiriciye hiçbir zaman gönderilmez</strong>. Duyurular tek yönlüdür, herkese aynı metin gider ve hiçbir kişisel veri taşımaz; uygulama duyuruları alırken sizin hakkınızda hiçbir bilgi göndermez. Duyuruları okumak için bildirime ya da iCloud hesabına gerek yoktur — Menü &gt; Duyurular ekranı bildirimler kapalıyken de çalışır.</p>
+
+<h2>Kamera ve fotoğraflar</h2>
+<p>Fiş/fatura fotoğrafı eklemek isterseniz kamera ve fotoğraf erişimi istenir. Bu izinler yalnızca siz bir fiş eklediğinizde kullanılır. Görseller cihazınızda saklanır ve geliştiricinin ya da üçüncü bir tarafın sunucusuna hiçbir zaman yüklenmez.</p>
+<p><strong>iCloud eşitlemesi açıksa fiş görselleri de eşitlenir</strong> — ilgili işlem kaydına iliştirilmiş bir dosya olarak, yalnızca size ait özel iCloud alanınıza. Böylece bir cihazda çektiğiniz fiş diğer cihazınızda da görünür. Kapalıyken görseller cihazdan çıkmaz. Bir fişi kaldırdığınızda ya da işlemi sildiğinizde görsel hem cihazdan hem iCloud'dan silinir. Fotoğraflar saklanmadan önce küçültülür (uzun kenarı en fazla 2048 piksel), böylece iCloud alanınızda gereğinden fazla yer kaplamazlar.</p>
+<p><strong>Fişteki yazılar cihazınızda okunur.</strong> Tutarı, tarihi ve kategoriyi size önerebilmek için eklediğiniz fişin metni tanınır. Bu işlem tamamen cihazınızda, Apple'ın işletim sistemine gömülü metin tanıma altyapısıyla yapılır: ne fotoğraf ne de içinden çıkan metin bu iş için herhangi bir sunucuya gönderilir. Kategori tahmini de cihazda, yalnızca sizin kendi geçmiş kayıtlarınıza bakılarak yapılır. Öneriler kendiliğinden uygulanmaz; siz onaylamadan hiçbir alan değişmez.</p>
+
+<h2>Biyometrik kilit</h2>
+<p>Uygulamayı Face ID / Touch ID veya PIN ile kilitleyebilirsiniz. Biyometrik veriler Apple tarafından cihazda işlenir ve uygulamaya hiçbir zaman aktarılmaz. PIN'iniz cihazın güvenli anahtar zincirinde (Keychain) saklanır.</p>
+
+<h2>Analitik ve reklam</h2>
+<p>Uygulama <strong>hiçbir</strong> analitik, reklam, çökme raporlama veya izleme (tracking) SDK'sı içermez. Sizi uygulamalar veya web siteleri arasında takip etmeyiz.</p>
+
+<h2>Çocukların gizliliği</h2>
+<p>Uygulama çocuklardan bilerek kişisel veri toplamaz. Toplanan hiçbir kişisel finansal veri tarafımıza ulaşmaz; veriler cihazda, siz açarsanız ek olarak kendi iCloud alanınızda kalır.</p>
+
+<h2>Verilerinizin silinmesi</h2>
+<p>Verileriniz cihazınızda saklandığından, uygulamayı kaldırdığınızda cihazdaki finansal verileriniz kalıcı olarak silinir. Kayıtları uygulama içinden tek tek de silebilirsiniz.</p>
+<p>iCloud eşitlemeyi kullandıysanız, iCloud'daki kopya cihazdan bağımsızdır: uygulamayı silmek veya uygulama içindeki iCloud ayarını kapatmak bu kopyayı kaldırmaz. iCloud'daki kopyayı iOS'ta <em>Ayarlar &gt; Apple Kimliği &gt; iCloud &gt; Hesap Depolamasını Yönet</em> yolunu izleyip listeden Benim Cüzdanım'ı seçerek silebilirsiniz. Veri sizin iCloud hesabınızda durduğundan geliştiricinin ona erişimi ve onu sizin adınıza silme imkânı yoktur.</p>
+
+<h2>Politika değişiklikleri</h2>
+<p>Bu politika güncellenirse, güncel metin bu sayfada yayımlanır ve yukarıdaki tarih değişikliği yansıtır.</p>
+
+<h2>İletişim</h2>
+<p>Gizlilikle ilgili sorularınız için: <a href="mailto:sefaerenakdogan@outlook.com">sefaerenakdogan@outlook.com</a></p>
+
+<hr>
+<footer>Benim Cüzdanım · Geliştirici: Sefa Eren Akdoğan</footer>
+
+</main>
+</body>
+</html>
