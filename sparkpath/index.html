@@ -3,108 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sparkpath / Akım Yolu — Destek / Support</title>
+<title>Sparkpath / Devremülatör — Destek / Support</title>
+<meta name="description" content="Döndürmeli devre bulmacası. Destek ve sıkça sorulan sorular. Rotating circuit puzzle — support and FAQ.">
 <style>
   :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
   body {
-    margin: 0 auto; padding: 2.5rem 1.25rem 4rem; max-width: 42rem;
+    margin: 0 auto; padding: 2.5rem 1.25rem 4rem; max-width: 44rem;
     font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #f4f6fb; color: #101827;
+    background: #e7ecf6; color: #101827;
   }
+  header { display: flex; align-items: center; gap: 1rem; margin-bottom: .5rem; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 14px; flex: none;
+    background: linear-gradient(135deg, #12203a, #070b18);
+    display: grid; place-items: center;
+  }
+  .mark svg { display: block; }
+  h1 { font-size: 1.9rem; margin: 0; letter-spacing: -.01em; }
+  .lede { color: #5a6b85; margin: .25rem 0 2rem; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; }
+  h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+  .card {
+    background: #fff; border: 1px solid #c8d5e8; border-radius: 16px;
+    padding: 1.25rem 1.5rem; margin: 1.25rem 0;
+  }
+  a { color: #0b6e7a; }
+  ul { padding-left: 1.2rem; }
+  hr { border: 0; border-top: 1px solid #c8d5e8; margin: 3rem 0; }
+  footer { margin-top: 2.5rem; font-size: .875rem; color: #5a6b85; }
   @media (prefers-color-scheme: dark) {
     body { background: #0a0f1e; color: #eaf0fa; }
     .card { background: #131c33; border-color: #1e2a47; }
-    h1, h2 { color: #eaf0fa; }
-    .lede { color: #93a3c0; }
-    a { color: #7cb0ff; }
+    .lede, footer { color: #93a3c0; }
+    a { color: #45e3d5; }
+    hr { border-color: #1e2a47; }
   }
-  h1 { font-size: 1.9rem; margin: 0 0 .25rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
-  .lede { color: #5a6b85; margin: 0 0 2rem; }
-  .card {
-    background: #fff; border: 1px solid #c8d5e8; border-radius: 16px;
-    padding: 1.25rem 1.5rem; margin: 1.5rem 0;
-  }
-  details { border-bottom: 1px solid #c8d5e8; padding: .75rem 0; }
-  details:last-child { border-bottom: 0; }
-  summary { cursor: pointer; font-weight: 600; }
-  details p { margin: .5rem 0 0; }
-  footer { margin-top: 3rem; font-size: .875rem; color: #5a6b85; }
-  hr { border: 0; border-top: 1px solid #c8d5e8; margin: 3rem 0; }
 </style>
 </head>
 <body>
 
-<h1>Akım Yolu — Destek</h1>
-<p class="lede">Döndürmeli devre bulmacası. Hesap yok, reklam yok, internet gerekmez.</p>
+<header>
+  <div class="mark" aria-hidden="true">
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+      <path d="M6 11h7v12h9" stroke="#58e9db" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 23h6" stroke="#58e9db" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="13" cy="11" r="3.4" fill="#f7ba4a"/>
+    </svg>
+  </div>
+  <div>
+    <h1>Sparkpath</h1>
+    <p class="lede" style="margin:0">Devremülatör · Döndürmeli devre bulmacası · Rotating circuit puzzle</p>
+  </div>
+</header>
 
 <div class="card">
-  <details>
-    <summary>Oyun internetsiz çalışıyor mu?</summary>
-    <p>Evet. Bütün bulmacalar cihazınızda üretiliyor; oyun hiçbir sunucuya
-    bağlanmıyor ve uçak modunda tıpatıp aynı çalışıyor.</p>
-  </details>
-  <details>
-    <summary>İlerlemem kayboldu.</summary>
-    <p>İlerleme yalnızca cihazda saklanıyor ve buluta gönderilmiyor.
-    Uygulamayı silmek ya da Ayarlar'daki “İlerlemeyi sıfırla” seçeneği hepsini
-    siler; bunun geri dönüşü yok.</p>
-  </details>
-  <details>
-    <summary>Günlük bulmaca serim sıfırlandı.</summary>
-    <p>Seri, günlük bulmacayı oynadığınız ardışık günlerden sayılıyor. Bir gün
-    atlandığında sıfırlanıyor. Gün sınırı cihazınızın kendi saat diliminde.</p>
-  </details>
-  <details>
-    <summary>Titreşimi nasıl kapatırım?</summary>
-    <p>Ayarlar ekranından. Tema tercihi de aynı yerde.</p>
-  </details>
+  <strong>Yardım mı lazım?</strong> Bana yaz:
+  <a href="mailto:sefaerenakdogan@outlook.com?subject=Ak%C4%B1m">sefaerenakdogan@outlook.com</a><br>
+  <span class="lede">Need help? Email me at the address above — in Turkish or English.</span>
 </div>
 
-<h2>İletişim</h2>
-<p>Soru, hata bildirimi ve öneri için:
-<a href="mailto:sefaerenakdogan@outlook.com">sefaerenakdogan@outlook.com</a></p>
+<div class="card">
+  <strong>Oyunun adı dile göre değişiyor.</strong> Hepsi aynı uygulama:
+  <span class="lede">The game's name differs by language. All the same app:</span>
+  <ul style="margin:.6rem 0 0">
+    <li>Sparkpath <span class="lede">— English</span></li>
+    <li>Devremülatör <span class="lede">— Türkçe</span></li>
+    <li>Stromlauf <span class="lede">— Deutsch</span></li>
+    <li>Fil Vif <span class="lede">— Français</span></li>
+    <li>Corriente Viva <span class="lede">— Español</span></li>
+    <li>Corrente Viva <span class="lede">— Italiano, Português</span></li>
+    <li>Stroomloop <span class="lede">— Nederlands</span></li>
+    <li>Tor Prądu <span class="lede">— Polski</span></li>
+    <li>Strömbana <span class="lede">— Svenska</span></li>
+    <li>Jalur Arus <span class="lede">— Bahasa Indonesia</span></li>
+    <li>Mạch Sáng <span class="lede">— Tiếng Việt</span></li>
+  </ul>
+</div>
 
-<h2>Gizlilik</h2>
-<p><a href="privacy/">Gizlilik politikası</a></p>
+<h2>Sıkça sorulanlar</h2>
+
+<h3>"En iyi" ne demek?</h3>
+<p>Tahtayı bitirmek için gereken en az dokunuş sayısı. Üç yıldız almak için o
+sayıyı tutturman ve hiç ipucu kullanmaman gerekiyor. Karo tek yöne döndüğü
+için fazladan bir dokunuş sana üç dokunuşa mal olur — dokunmadan önce düşün.</p>
+
+<h3>İpucu neden bitiyor?</h3>
+<p>Her bölümde tahtanın beşte biri kadar ipucu hakkın var. Sınırsız olsaydı oyun
+kendi kendini oynardı. İpucu her zaman kaynaktan başlar ve ışığı bir adım
+ilerletir; bulmacayı senin yerine çözmez.</p>
+
+<h3>İlerlemem nerede duruyor? Kaybolur mu?</h3>
+<p>Yalnız telefonunda. Hesap yok, bulut yok, eşitleme yok. Uygulamayı silersen
+ilerleme de gider ve geri getirmenin yolu yoktur. Yeni bir telefona geçtiğinde
+ilerleme taşınmaz.</p>
+
+<h3>Bir bölümü tekrar oynayabilir miyim?</h3>
+<p>Evet. Bölüm bitiş kartındaki <em>Tekrar dene</em> ile aynı tahtaya dönersin,
+ya da Yolculuk haritasından herhangi bir bölümü yeniden açarsın. Daha kötü bir
+sonuç kazandığın yıldızı düşürmez.</p>
+
+<h3>Uygulama internet kullanıyor mu?</h3>
+<p>Hayır, hiç. Oyun hiçbir ağ çağrısı yapmıyor; uçak modunda tıpatıp aynı
+çalışıyor. Ayrıntı için <a href="privacy/">gizlilik politikası</a>.</p>
+
+<h3>Titreşim hissetmiyorum</h3>
+<p>Önce uygulamada <em>Ayarlar → Titreşim</em> açık mı bak. Açıksa sorun
+sistemdedir: <em>Ayarlar → Sesler ve Dokunsal Tepkiler → Sistem Dokunsal
+Tepkileri</em> kapalıysa iOS bütün titreşimleri susturur. Düşük güç modu da
+haptikleri kapatır.</p>
+
+<h3>Hangi diller var?</h3>
+<p>Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce
+(Brezilya), Felemenkçe, Lehçe, İsveççe, Endonezce, Vietnamca. Uygulamanın dilini
+iOS <em>Ayarlar</em> içinde oyunun satırını açıp <em>Dil</em>'den değiştirebilirsin.</p>
+
+<h3>Bir hata buldum ya da önerim var</h3>
+<p>Yaz lütfen. Hangi bölümde olduğunu, telefon modelini ve iOS sürümünü
+eklersen çok yardımcı olur.</p>
 
 <hr>
 
-<h1>Sparkpath — Support</h1>
-<p class="lede">A rotating circuit puzzle. No account, no ads, no internet required.</p>
+<h2>Support (English)</h2>
 
-<div class="card">
-  <details>
-    <summary>Does the game work offline?</summary>
-    <p>Yes. Every puzzle is generated on your device; the game connects to no
-    server and behaves identically in airplane mode.</p>
-  </details>
-  <details>
-    <summary>My progress is gone.</summary>
-    <p>Progress is stored only on the device and is never uploaded. Deleting
-    the app, or “Reset progress” in Settings, erases all of it, and that cannot
-    be undone.</p>
-  </details>
-  <details>
-    <summary>My daily streak reset.</summary>
-    <p>The streak counts consecutive days on which you played the daily puzzle;
-    missing a day resets it. The day boundary follows your device's own time
-    zone.</p>
-  </details>
-  <details>
-    <summary>How do I turn off haptics?</summary>
-    <p>In the Settings screen, next to the theme preference.</p>
-  </details>
-</div>
+<h3>What does "par" mean?</h3>
+<p>The fewest taps needed to finish the board. Three stars require matching that
+number without using a hint. Tiles turn one way only, so an extra tap costs you
+three — think before you tap.</p>
 
-<h2>Contact</h2>
-<p>Questions, bug reports and suggestions:
-<a href="mailto:sefaerenakdogan@outlook.com">sefaerenakdogan@outlook.com</a></p>
+<h3>Why do hints run out?</h3>
+<p>You get hints for one fifth of the board. Unlimited hints would play the game
+for you. A hint always starts at the source and pushes the light one step
+further; it does not solve the puzzle for you.</p>
 
-<h2>Privacy</h2>
-<p><a href="privacy/">Privacy policy</a></p>
+<h3>Where is my progress stored? Can I lose it?</h3>
+<p>Only on your phone. No account, no cloud, no sync. Deleting the app deletes
+your progress and there is no way to get it back. It does not move to a new
+phone.</p>
 
-<footer>Sparkpath / Akım Yolu &middot; Sefa Eren Akdoğan</footer>
+<h3>Can I replay a level?</h3>
+<p>Yes. Use <em>Try again</em> on the finish card, or reopen any level from the
+Journey map. A worse result never lowers the stars you already earned.</p>
+
+<h3>Does the app use the internet?</h3>
+<p>No, never. The game makes no network calls at all and behaves identically in
+airplane mode. See the <a href="privacy/">privacy policy</a>.</p>
+
+<h3>I cannot feel any haptics</h3>
+<p>First check <em>Settings → Haptics</em> inside the app. If it is on, the cause
+is system-level: iOS silences all haptics when <em>Settings → Sounds &amp;
+Haptics → System Haptics</em> is off, and also in Low Power Mode.</p>
+
+<h3>Which languages are supported?</h3>
+<p>English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil),
+Dutch, Polish, Swedish, Indonesian and Vietnamese. Change it in
+iOS <em>Settings</em>, then the game's row, then <em>Language</em>.</p>
+
+<footer>
+  Sparkpath / Devremülatör · <a href="privacy/">Gizlilik / Privacy</a> ·
+  <a href="mailto:sefaerenakdogan@outlook.com">sefaerenakdogan@outlook.com</a>
+</footer>
 
 </body>
 </html>
